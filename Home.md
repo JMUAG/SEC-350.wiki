@@ -12,3 +12,5 @@
 
 ## FW01
 - Make sure your network adapters are in the proper order *WAN.DMZ.LAN*
+
+https://docs.google.com/document/d/1l0ROa_lKPQsI_6tjtbcw9JpLhfjrpfWcHYVExsXCWpE/edit
