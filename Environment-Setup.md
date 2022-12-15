@@ -1,4 +1,3 @@
-# Environment Setup
 ## RW01
 - Sudo -i
 - Adduser *username*
